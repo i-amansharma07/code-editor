@@ -1,0 +1,64 @@
+# 🐍 Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 📦 Virtual Environment
+
+venv/
+.venv/
+env/
+ENV/
+
+# 🔐 Environment variables
+
+.env
+.env.*
+
+# 🧪 Testing / coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 🧾 Logs
+
+*.log
+
+# 🗂️ Temporary files (important for your executor)
+
+*.tmp
+*.temp
+/tmp/
+temp/
+
+# 🧠 IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🐳 Docker (if you add later)
+
+*.tar
+docker-compose.override.yml
+
+# 📦 Build / dist
+
+build/
+dist/
+*.egg-info/
+
+# 🧪 OS files
+
+.DS_Store
+Thumbs.db
+
+# 🔥 Node (since you're running JS too)
+
+node_modules/
+npm-debug.log*
