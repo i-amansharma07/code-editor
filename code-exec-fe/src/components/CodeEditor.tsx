@@ -25,7 +25,6 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
     // Add Ctrl+S (Cmd+S on Mac) to prevent browser save
     editor.addCommand(monaco.KeyMod.CtrlCmd | monaco.KeyCode.KeyS, () => {
       // Just prevent default, no additional action needed as it's handled globally or just blocked here
-      console.log("Ctrl+S captured in editor - preventing default browser save.");
     });
   };
 
